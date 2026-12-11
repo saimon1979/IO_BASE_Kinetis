@@ -1,0 +1,29 @@
+-mcpu=cortex-m4
+-mthumb
+-mfloat-abi=soft
+-g3
+-gdwarf-2
+-gstrict-dwarf
+-nostdinc
+-I"C:/Freescale/CW MCU v10.5/MCU/ProcessorExpert/lib/Kinetis/pdd/inc"
+-I"C:/Freescale/Freescale_MQX_4_0/mfs/examples/mfs_usb"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/usb"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/shell"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/psp"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/mfs"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/bsp/Sources"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/bsp/Generated_Code"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug/bsp"
+-I"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/debug"
+-I"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/EWL_Runtime/include"
+-I"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/EWL_C/include"
+-I"C:/Freescale/Freescale_MQX_4_0/mfs/examples/mfs_usb/cw10gcc/IO_Base_K20_72_Versione_Unica/Src/GFLIB/"
+-O0
+-ffunction-sections
+-fdata-sections
+-Wall
+-std=gnu99
+-D_DEBUG=1 
+-fno-strict-aliasing 
+-c
+-fmessage-length=0

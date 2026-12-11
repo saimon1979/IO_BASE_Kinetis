@@ -1,0 +1,56 @@
+"./Source/usb_classes.o"
+"./Source/main_Task.o"
+"./Source/USB_Task.o"
+"./Source/USB_File.o"
+"./Source/Tasks.o"
+"./Source/Command_Lists.o"
+"./Src/usb_classes.o"
+"./Src/pid.o"
+"./Src/main_Task.o"
+"./Src/USB_Task.o"
+"./Src/USB_File.o"
+"./Src/Tasks.o"
+"./Src/Modbus.o"
+"./Src/Functions.o"
+"./Src/Devices.o"
+"./Src/Command_Lists.o"
+-Xlinker
+--start-group 
+"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/shell/shell.a"
+"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/bsp/bsp.a"
+"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/psp/psp.a"
+"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/usb/usbh.a"
+"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/mfs/mfs.a"
+"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m/__arm_start.o"
+"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m/__arm_end.o"
+-l"stdc++"
+-l"m"
+-l"rt"
+-l"supc++"
+-l"c++"
+-l"gcc"
+-l"c"
+-Xlinker
+--end-group
+-mcpu=cortex-m4
+-mthumb
+-mfloat-abi=soft
+-g3
+-gdwarf-2
+-gstrict-dwarf
+-T"C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/bsp/intflash.ld"
+-nostartfiles
+-nodefaultlibs
+-nostdlib
+-Xlinker
+--gc-sections
+-L"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m"
+-L"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m"
+-L"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m"
+-L"C:/Freescale/CW MCU v10.5/Cross_Tools/arm-none-eabi-gcc-4_7_3/arm-none-eabi/lib/armv7e-m"
+-L"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m"
+-L"C:/Freescale/CW MCU v10.5/Cross_Tools/arm-none-eabi-gcc-4_7_3/lib/gcc/arm-none-eabi/4.7.3/armv7e-m"
+-L"C:/Freescale/CW MCU v10.5/MCU/ARM_GCC_Support/ewl/lib/armv7e-m"
+-Wl,-Map,mfs_usb_IO_Base_K20_72.map
+-n
+-z muldefs

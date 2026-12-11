@@ -1,0 +1,17 @@
+################################################################################
+# These macros are used by makefiles and argument files.
+# When a space is included in the path and quotes (") cannot be used,
+# a _ESCAPE version of the macro is added that escapes the space with backslash (\).
+################################################################################
+
+export GNU_Make_Install_DirEnv=$(CWInstallLocationEnv)/gnu/bin
+export ProjDirPath=C:/Freescale/Freescale_MQX_4_0/mfs/examples/mfs_usb/cw10gcc/IO_Base_K20_72
+export FREESCALE=C:/Freescale
+export USB=C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/usb
+export CWInstallLocationEnv=C:/Freescale/CW MCU v10.5
+export MFS=C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/mfs
+export ARMSourceryDirEnv=$(CWInstallLocationEnv)/Cross_Tools/arm-none-eabi-gcc-4_7_3/bin
+export PSP=C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/psp
+export SHELL1=C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/shell
+export BSP=C:/Freescale/Freescale_MQX_4_0/lib/IO_Base_K20_72.cw10gcc/release/bsp
+export SRC=C:/Freescale/Freescale_MQX_4_0/mfs/examples/mfs_usb/cw10gcc/IO_Base_K20_72/Src

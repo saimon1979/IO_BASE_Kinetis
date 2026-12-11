@@ -1,0 +1,28 @@
+/*
+ * T4L.h
+ *
+ *  Created on: Jul 21, 2014
+ *      Author: CampaniM
+ */
+
+#ifndef T4L_H_
+#define T4L_H_
+
+#ifdef T4L_VARIABLES
+uint_32 T4L_Status = 0;
+char* T4L_Databuf;
+#else 
+extern uint_32 T4L_Status;
+extern char* T4L_Databuf;
+#endif
+
+#define T4L_DATABUF_SIZE 	0x500
+#define MAX_APPFILE_SIZE	0x1000000
+
+enum {T4L_IDLE=0,T4L_FILE_OPEN,T4L_WAIT_BOOT_ACK,T4L_BOOTMODE_INIT,T4L_BOOTMODE,T4L_BOOT_END,
+	T4L_IO_EXP_FILE_OPEN,T4L_WAIT_IDLE_ACK,T4L_IOEXP_INIT_BOOT,T4L_IOEXP_BOOTMODE,T4L_BOOT_ERR};
+
+enum {HEAD_T=0,HEAD_E,HEAD_M,HEAD_A,HEAD_FBHH,HEAD_FBHL,HEAD_FBLH,HEAD_FBLL,HEAD_CRCH,HEAD_CRCL,HEAD_LEN};
+
+#endif /* T4L_H_ */
+
